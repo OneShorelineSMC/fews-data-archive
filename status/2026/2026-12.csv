@@ -1,0 +1,2 @@
+datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_driver,rising_fast,trend_ft_per_hr,tide,reasons,staff_notes,changed,code_version
+2026-12-08 19:55,colma,no,offline,0,,,0,,no,,"{""ft"":0.38,""source"":""measured"",""rising"":true,""next_high"":""2026-12-09 00:54"",""next_high_ft"":5.17,""high_soon"":false}",,only one working rain gauge,status,92859a5b1d
