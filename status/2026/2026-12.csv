@@ -1,3 +1,4 @@
 datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_driver,rising_fast,trend_ft_per_hr,tide,reasons,staff_notes,changed,code_version
 2026-12-08 19:55,colma,no,offline,0,,,0,,no,,"{""ft"":0.38,""source"":""measured"",""rising"":true,""next_high"":""2026-12-09 00:54"",""next_high_ft"":5.17,""high_soon"":false}",,only one working rain gauge,status,92859a5b1d
 2026-12-09 09:45,colma,no,none,0,,,0,,no,0.01,"{""ft"":6.53,""source"":""measured"",""rising"":true,""next_high"":""2026-12-09 11:09"",""next_high_ft"":6.5,""high_soon"":true}",,only one working rain gauge,status,fb84a597e9
+2026-12-09 23:15,greenhills,yes,offline,0,,,0,,no,,,,only one working rain gauge,status,08862de028
