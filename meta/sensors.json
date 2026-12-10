@@ -1297,6 +1297,25 @@
    "unit": "ft",
    "url": "https://oneshorelineearlywarning.onerain.com/sensor/?site_id=28&site=b7ae4c33-4536-443f-bcc5-72ded98d2412&device_id=1&device=cbd2cde7-ac86-4ad2-8a9d-a2f6d7575cd8"
   },
+  "pil_rain_41301": {
+   "creek": "pilarcitos",
+   "creek_name": "Pilarcitos Creek",
+   "freq": null,
+   "kind": "rain_increment",
+   "label": "Highway 92",
+   "name": "Highway 92 (41301) \u2013 Rain",
+   "number": "41301",
+   "preview": true,
+   "reports": null,
+   "role": "rain",
+   "source": "onerain",
+   "source_id": "onerain 41301 site_id=49 device_id=5",
+   "thresholds": [],
+   "tidal": null,
+   "tide_station": null,
+   "unit": "in",
+   "url": "https://oneshorelineearlywarning.onerain.com/sensor/?site_id=49&site=cd0539bc-47ab-4f1f-960c-e32274a77904&device_id=5&device=fc5bf619-6048-4903-b8ed-929add3200d7"
+  },
   "pil_rain_pld": {
    "creek": "pilarcitos",
    "creek_name": "Pilarcitos Creek",
@@ -1542,6 +1561,25 @@
    "tide_station": null,
    "unit": "ft",
    "url": "https://waterdata.usgs.gov/monitoring-location/USGS-11162630/"
+  },
+  "pil_stage_41301": {
+   "creek": "pilarcitos",
+   "creek_name": "Pilarcitos Creek",
+   "freq": null,
+   "kind": "stage",
+   "label": "Highway 92",
+   "name": "Pilarcitos Creek near Highway 92 (41301) \u2013 Stage",
+   "number": "41301",
+   "preview": true,
+   "reports": "on change",
+   "role": "stages",
+   "source": "onerain",
+   "source_id": "onerain 41301 site_id=49 device_id=3",
+   "thresholds": [],
+   "tidal": false,
+   "tide_station": null,
+   "unit": "ft",
+   "url": "https://oneshorelineearlywarning.onerain.com/sensor/?site_id=49&site=cd0539bc-47ab-4f1f-960c-e32274a77904&device_id=3&device=5f253cec-9daa-437f-86c0-df7656376810"
   },
   "pul_rain": {
    "freq": null,
@@ -2559,5 +2597,5 @@
    "url": "https://waterdata.usgs.gov/monitoring-location/USGS-11162753/"
   }
  },
- "updated": "2026-12-08 22:40:16"
+ "updated": "2026-12-09 16:50:17"
 }
