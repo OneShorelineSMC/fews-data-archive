@@ -42,3 +42,8 @@ changed_utc,sensor,creek,kind,unit,source,source_id,label,number,thresholds_hash
 2026-11-24T20:38:36Z,pul_rain,,rain_increment,in,onerain,onerain,,,6d9695b0f6,74234e98af,first record
 2026-12-10T00:52:10Z,pil_rain_41301,pilarcitos,rain_increment,in,onerain,onerain 41301 site_id=49 device_id=5,Highway 92,41301,d09bea4ca0,74234e98af,first record
 2026-12-10T00:52:10Z,pil_stage_41301,pilarcitos,stage,ft,onerain,onerain 41301 site_id=49 device_id=3,Highway 92,41301,d09bea4ca0,74234e98af,first record
+2026-12-27T01:27:37Z,pil_rain_41301,pilarcitos,rain_increment,in,onerain,onerain 41301 site_id=49 device_id=5,Near Pilarcitos Quarry Road,41301,d09bea4ca0,74234e98af,changed: label
+2026-12-27T01:27:37Z,pil_stage_111626182,,stage,ft,onerain,onerain,,,6d9695b0f6,74234e98af,"changed: creek, source, source_id, label, number, thresholds_hash"
+2026-12-27T01:27:37Z,pil_stage_11162619,,stage,ft,onerain,onerain,,,6d9695b0f6,74234e98af,"changed: creek, source, source_id, label, number, thresholds_hash"
+2026-12-27T01:27:37Z,pil_stage_11162630,pilarcitos,stage,ft,usgs,usgs 11162630 00065,Near Highway 1,USGS 11162630,f5bddc58c6,74234e98af,changed: label
+2026-12-27T01:27:37Z,pil_stage_41301,pilarcitos,stage,ft,onerain,onerain 41301 site_id=49 device_id=3,Near Pilarcitos Quarry Road,41301,d09bea4ca0,74234e98af,changed: label

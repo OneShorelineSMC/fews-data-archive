@@ -1302,8 +1302,8 @@
    "creek_name": "Pilarcitos Creek",
    "freq": null,
    "kind": "rain_increment",
-   "label": "Highway 92",
-   "name": "Highway 92 (41301) \u2013 Rain",
+   "label": "Near Pilarcitos Quarry Road",
+   "name": "Near Pilarcitos Quarry Road (41301) \u2013 Rain",
    "number": "41301",
    "preview": true,
    "reports": null,
@@ -1458,42 +1458,20 @@
    "url": "https://oneshorelineearlywarning.onerain.com/sensor/?site_id=20&site=90029e8e-c186-4ef5-9547-35ad364fa802&device_id=2&device=14c80532-b1c9-4cf5-af32-41a4497ef030"
   },
   "pil_stage_111626182": {
-   "creek": "pilarcitos",
-   "creek_name": "Pilarcitos Creek",
    "freq": null,
    "kind": "stage",
-   "label": "Below Pilarcitos Lake Spillway",
    "name": "Pilarcitos Creek below Pilarcitos Lake Spillway (USGS 111626182) \u2013 Stage",
-   "number": "USGS 111626182",
-   "preview": true,
-   "reports": "interval",
-   "role": "stages",
-   "source": "usgs",
-   "source_id": "usgs 111626182 00065",
-   "thresholds": [],
-   "tidal": false,
-   "tide_station": null,
-   "unit": "ft",
-   "url": "https://waterdata.usgs.gov/monitoring-location/USGS-111626182/"
+   "source": "onerain",
+   "source_id": "onerain",
+   "unit": "ft"
   },
   "pil_stage_11162619": {
-   "creek": "pilarcitos",
-   "creek_name": "Pilarcitos Creek",
    "freq": null,
    "kind": "stage",
-   "label": "Above Stone Dam",
    "name": "Pilarcitos Creek above Stone Dam (USGS 11162619) \u2013 Stage",
-   "number": "USGS 11162619",
-   "preview": true,
-   "reports": "interval",
-   "role": "stages",
-   "source": "usgs",
-   "source_id": "usgs 11162619 00065",
-   "thresholds": [],
-   "tidal": false,
-   "tide_station": null,
-   "unit": "ft",
-   "url": "https://waterdata.usgs.gov/monitoring-location/USGS-11162619/"
+   "source": "onerain",
+   "source_id": "onerain",
+   "unit": "ft"
   },
   "pil_stage_11162620": {
    "creek": "pilarcitos",
@@ -1519,8 +1497,8 @@
    "creek_name": "Pilarcitos Creek",
    "freq": null,
    "kind": "stage",
-   "label": "Half Moon Bay",
-   "name": "Pilarcitos Creek at Half Moon Bay (USGS 11162630) \u2013 Stage",
+   "label": "Near Highway 1",
+   "name": "Pilarcitos Creek near Highway 1 (USGS 11162630) \u2013 Stage",
    "number": "USGS 11162630",
    "preview": true,
    "reports": "interval",
@@ -1567,8 +1545,8 @@
    "creek_name": "Pilarcitos Creek",
    "freq": null,
    "kind": "stage",
-   "label": "Highway 92",
-   "name": "Pilarcitos Creek near Highway 92 (41301) \u2013 Stage",
+   "label": "Near Pilarcitos Quarry Road",
+   "name": "Pilarcitos Creek near Pilarcitos Quarry Road (41301) \u2013 Stage",
    "number": "41301",
    "preview": true,
    "reports": "on change",
@@ -2597,5 +2575,5 @@
    "url": "https://waterdata.usgs.gov/monitoring-location/USGS-11162753/"
   }
  },
- "updated": "2026-12-26 08:15:23"
+ "updated": "2026-12-26 17:25:21"
 }
