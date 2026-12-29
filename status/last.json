@@ -7,11 +7,11 @@
   "trigger": ""
  },
  "belmont": {
-  "level": 1,
+  "level": 0,
   "rain_level": 0,
-  "rising_fast": "yes",
-  "status": "likely",
-  "trigger": "Flooding likely (rain + tide)"
+  "rising_fast": "no",
+  "status": "none",
+  "trigger": ""
  },
  "butano": {
   "level": 0,
@@ -23,8 +23,8 @@
  "colma": {
   "level": 0,
   "rain_level": 0,
-  "rising_fast": "yes",
-  "status": "alert",
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "greenhills": {
@@ -49,10 +49,10 @@
   "trigger": ""
  },
  "sanbruno": {
-  "level": 1,
+  "level": 0,
   "rain_level": 0,
-  "rising_fast": "yes",
-  "status": "alert",
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "sanfrancisquito": {
