@@ -35,10 +35,10 @@
   "trigger": ""
  },
  "pescadero": {
-  "level": 0,
+  "level": 2,
   "rain_level": 1,
-  "rising_fast": "no",
-  "status": "none",
+  "rising_fast": "yes",
+  "status": "ready",
   "trigger": ""
  },
  "pilarcitos": {
@@ -57,7 +57,7 @@
  },
  "sanfrancisquito": {
   "level": 0,
-  "rain_level": 1,
+  "rain_level": 0,
   "rising_fast": "no",
   "status": "none",
   "trigger": ""
