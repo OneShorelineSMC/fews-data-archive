@@ -8,16 +8,16 @@
  },
  "belmont": {
   "level": 0,
-  "rain_level": 3,
+  "rain_level": 0,
   "rising_fast": "no",
   "status": "none",
   "trigger": ""
  },
  "butano": {
-  "level": 3,
+  "level": 0,
   "rain_level": 0,
-  "rising_fast": "yes",
-  "status": "likely",
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "colma": {
@@ -35,38 +35,38 @@
   "trigger": ""
  },
  "pescadero": {
-  "level": 3,
-  "rain_level": 2,
-  "rising_fast": "yes",
-  "status": "likely",
+  "level": 0,
+  "rain_level": 1,
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "pilarcitos": {
-  "level": 2,
+  "level": 1,
   "rain_level": 0,
   "rising_fast": "no",
-  "status": "ready",
+  "status": "alert",
   "trigger": ""
  },
  "sanbruno": {
   "level": 0,
-  "rain_level": 2,
+  "rain_level": 0,
   "rising_fast": "no",
   "status": "none",
   "trigger": ""
  },
  "sanfrancisquito": {
   "level": 0,
-  "rain_level": 2,
+  "rain_level": 1,
   "rising_fast": "no",
-  "status": "alert",
+  "status": "none",
   "trigger": ""
  },
  "sangregorio": {
-  "level": 1,
-  "rain_level": 2,
-  "rising_fast": "yes",
-  "status": "alert",
+  "level": 0,
+  "rain_level": 1,
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "sanmateo": {
