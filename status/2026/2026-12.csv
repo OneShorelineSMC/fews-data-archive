@@ -34,3 +34,5 @@ datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_dri
 2026-12-28 19:55,colma,no,none,0,,,0,,no,-0.04,"{""ft"":1.73,""source"":""measured"",""rising"":false,""next_high"":""2026-12-29 04:30"",""next_high_ft"":5.97,""high_soon"":false}",,only one working rain gauge,"status, rising_fast",44535b801e
 2026-12-28 19:55,sanbruno,no,none,0,,,0,,no,0.0,"{""ft"":1.73,""source"":""measured"",""rising"":false,""next_high"":""2026-12-29 04:30"",""next_high_ft"":5.97,""high_soon"":false}",,only one working rain gauge,"status, level, rising_fast",44535b801e
 2026-12-28 19:55,belmont,no,none,0,,,0,,no,-0.15,,,only one working rain gauge,"status, level, trigger, rising_fast",44535b801e
+2026-12-29 17:26,sanbruno,no,alert,1,Flood Monitoring,,0,,no,0.0,"{""ft"":6.54,""source"":""measured"",""rising"":false,""next_high"":""2026-12-30 05:16"",""next_high_ft"":6.13,""high_soon"":false}","{'code': 'why_monitoring', 'rising': False, 'rising_fast': False}",only one working rain gauge,"status, level",2cc43dcb1f
+2026-12-29 17:26,atherton,no,alert,0,,,0,,yes,0.62,,{'code': 'why_rising_fast'},only one working rain gauge,"status, rising_fast",2cc43dcb1f
