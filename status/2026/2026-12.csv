@@ -57,3 +57,4 @@ datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_dri
 2026-12-30 18:52,sangregorio,yes,none,0,,,0,,no,-0.2,,,only one working rain gauge,rain_level,04568e600a
 2026-12-30 18:52,pescadero,yes,none,0,,,0,,no,-0.9,,,only one working rain gauge,"status, level, rain_level, rising_fast",04568e600a
 2026-12-31 09:50,atherton,no,alert,0,,,0,,yes,0.12,,{'code': 'why_rising_fast'},only one working rain gauge,"status, rising_fast",309b0dc904
+2026-12-31 15:00,atherton,no,none,0,,,0,,no,-0.13,,,only one working rain gauge,"status, rising_fast",bd7c4241f1
