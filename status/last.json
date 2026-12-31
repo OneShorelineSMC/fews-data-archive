@@ -35,17 +35,17 @@
   "trigger": ""
  },
  "pescadero": {
-  "level": 2,
-  "rain_level": 1,
-  "rising_fast": "yes",
-  "status": "ready",
+  "level": 0,
+  "rain_level": 0,
+  "rising_fast": "no",
+  "status": "none",
   "trigger": ""
  },
  "pilarcitos": {
-  "level": 1,
+  "level": 0,
   "rain_level": 0,
   "rising_fast": "no",
-  "status": "alert",
+  "status": "none",
   "trigger": ""
  },
  "sanbruno": {
@@ -64,7 +64,7 @@
  },
  "sangregorio": {
   "level": 0,
-  "rain_level": 1,
+  "rain_level": 0,
   "rising_fast": "no",
   "status": "none",
   "trigger": ""

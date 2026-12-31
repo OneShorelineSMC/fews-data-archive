@@ -53,3 +53,6 @@ datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_dri
 2026-12-30 08:20,butano,yes,none,0,,,0,,no,-0.32,,,only one working rain gauge,"status, level, rising_fast",57e24e9736
 2026-12-30 14:15,sanfrancisquito,yes,none,0,,,0,,no,-0.22,,,,rain_level,f9cb6f8507
 2026-12-30 14:15,pescadero,yes,ready,2,Flood Watch,,1,"{""minutes"":1440,""inches"":3.78,""storm_years"":1.8,""gauge"":""pes_rain_lah"",""label"":""La Honda""}",yes,1.1,,"{'code': 'why_watch', 'rising_fast': True}; {'code': 'why_rain', 'rain': 1}",only one working rain gauge,"status, level, rising_fast",f9cb6f8507
+2026-12-30 18:52,pilarcitos,yes,none,0,,,0,,no,-0.14,,,only one working rain gauge,"status, level",04568e600a
+2026-12-30 18:52,sangregorio,yes,none,0,,,0,,no,-0.2,,,only one working rain gauge,rain_level,04568e600a
+2026-12-30 18:52,pescadero,yes,none,0,,,0,,no,-0.9,,,only one working rain gauge,"status, level, rain_level, rising_fast",04568e600a
