@@ -1,2 +1,3 @@
 datetime_local,creek,preview,status,level,level_name,trigger,rain_level,rain_driver,rising_fast,trend_ft_per_hr,tide,reasons,staff_notes,changed,code_version
 2027-01-01 11:45,greenhills,yes,offline,0,,,0,,no,,,,only one working rain gauge,status,b4f1de33b0
+2027-01-01 17:00,greenhills,yes,none,0,,,0,,no,0.0,,,only one working rain gauge,status,664d6397f3
